@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The H Factor &amp; Audience Research — Mustafa Moumouni</title>
+  <meta name="description" content="A USC Annenberg team film and interactive case study, plus two audience research projects on luxury fashion and a community toy drive.">
+  <link rel="canonical" href="https://portfolio.sot-p-myriad.com/research.html">
+  <meta property="og:title" content="The H Factor &amp; Audience Research — Mustafa Moumouni">
+  <meta property="og:image" content="https://portfolio.sot-p-myriad.com/h-factor-title.png">
+  <meta property="og:description" content="Watch a scene, enter The Control Room, and explore two audience research studies.">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--ink:#f2f2f5;--muted:#b7b7c2;--line:#2b2b32;--teal:#34e1ce;--orange:#ff9263}
+    *{box-sizing:border-box}
+    body{margin:0;background:#0b0b0c;color:var(--ink);font:16px/1.58 Inter,system-ui,sans-serif}
+    a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
+    :focus-visible{outline:3px solid var(--teal);outline-offset:5px}
+    .wrap{width:min(1100px,92%);margin-inline:auto}
+    header{border-bottom:1px solid var(--line)}
+    header .wrap,footer,nav,.links{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+    header .wrap{padding-block:20px}.brand{font-weight:800;color:var(--ink)}
+    nav a,footer{color:var(--muted);font-size:.93rem}
+    h1,h2,h3,p,figure{margin:0}
+    h1,h2,h3{line-height:1.12;letter-spacing:-.035em;text-wrap:balance}
+    h1{font-size:clamp(2.65rem,5.1vw,4.15rem);margin:10px 0 18px}
+    h2{font-size:clamp(2rem,4vw,2.7rem);margin:8px 0 24px}
+    h3{font-size:clamp(1.4rem,2.2vw,1.75rem);margin:12px 0 16px}
+    p{color:#d9d9e2}strong{color:var(--ink)}
+    .label{font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+    .feature .label{color:var(--orange)}
+    .feature,.studies{display:grid;gap:clamp(24px,4vw,50px);align-items:center;grid-template-columns: .92fr 1.08fr}
+    .feature{padding:clamp(32px,5vw,60px) 0 32px}
+    .feature p+p,.study p+p{margin-top:14px}
+    .feature p:first-of-type{font-size:1.08rem}
+    .links{justify-content:flex-start;gap:12px;margin-top:23px}
+    .cta{display:inline-block;border-radius:11px;background:var(--teal);color:#051414;padding:12px 17px;font-weight:700}
+    .cta:hover{background:#65f5df;text-decoration:none}
+    small,figcaption,.note{color:var(--muted);font-size:.86rem}
+    .player{position:relative;border:1px solid #37373d;border-radius:16px;overflow:hidden;background:#111}
+    video{display:block;aspect-ratio:16/9;width:100%;object-fit:contain}
+    .play{position:absolute;inset:0;background:transparent;border:none;color:white;font:600 .87rem Inter,system-ui,sans-serif;cursor:pointer}
+    .play span{position:absolute;bottom:13%;right:6%;padding:10px 14px;background:#0b0b0ef5;border:1px solid #ffffff80;border-radius:22px}
+    .play:focus-visible{outline-offset:-5px}.play:hover span{border-color:var(--teal)}
+    figcaption{margin-top:10px}
+    .edit{display:grid;grid-template-columns:1fr 1fr;gap:22px 42px;padding:25px 0 32px;border-top:1px solid var(--line)}
+    .edit h3{font-size:1.14rem;margin:0 0 9px;letter-spacing:-.015em}
+    .edit p{font-size:.97rem}
+    #research{border-top:1px solid var(--line);padding:38px 0 48px}
+    .studies{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:18px}
+    .study{padding:clamp(18px,3vw,29px);background:linear-gradient(155deg,#151519,#101012);border:1px solid var(--line);border-radius:16px;scroll-margin-top:16px}
+    .study .label{color:var(--muted)}
+    .study h3{max-width:25ch}
+    .study strong{font-weight:600}
+    .study .take{margin-top:20px;border-top:1px solid var(--line);padding-top:16px}
+    .take strong{color:var(--teal)}
+    dl{margin:18px 0 0}dl div{display:flex;gap:10px;margin:9px 0}dt{min-width:6.2rem;font-weight:600}dd{margin:0;color:#d9d9e2}
+    .chart{margin-top:16px;font-size:.86rem;font-variant-numeric:tabular-nums}
+    .chart div{display:grid;grid-template-columns:47px 1fr 51px;align-items:center;gap:10px;margin:5px 0}
+    .chart span{text-align:right}
+    .chart i{height:8px;background:#303037;border-radius:3px;overflow:hidden}
+    .chart i:after{content:"";display:block;width:var(--v);height:100%;background:var(--c);border-radius:3px}
+    .chart figcaption{margin:0 0 8px}
+    footer{border-top:1px solid var(--line);padding:20px 0 32px}
+    @media(max-width:850px){.feature,.studies{grid-template-columns:1fr}.feature{gap:24px}.feature p{max-width:65ch}.edit{gap:24px}.wrap{width:min(92%,675px)}}
+    @media(max-width:620px){.edit{grid-template-columns:1fr}header .wrap{padding:16px 0}nav{gap:8px 18px}.play span{padding:7px 11px;bottom:15%;font-size:.8rem}dl div{display:block}header nav{width:100%;justify-content:flex-start}.links small{display:block}h1{margin-bottom:12px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="index.html">Mustafa Moumouni</a>
+      <nav aria-label="Portfolio">
+        <a href="artistic.html">Artistic</a>
+        <a href="corporate.html">Corporate</a>
+        <a href="#research">Audience research ↓</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <article id="h-factor" aria-labelledby="title">
+      <div class="feature">
+        <div>
+          <div class="label">USC Annenberg &nbsp; / &nbsp; CMGT 500 &nbsp; / &nbsp; Team case study</div>
+          <h1 id="title">The H Factor</h1>
+          <p>When everyone sees a different part of a crisis, who puts the pieces together?</p>
+          <p>Our team built a film and an interactive exercise around communication at the 2021 Astroworld Festival. I directed and edited <em>Everyone Saw Something</em>, handled sound and played the security officer.</p>
+          <div class="links">
+            <a class="cta" href="https://cmgt500-the-h-factor-activity.netlify.app/#entry" target="_blank" rel="noopener">Enter The Control Room ↗</a>
+            <small>5–7 min · No account needed</small>
+          </div>
+        </div>
+        <figure>
+          <div class="player">
+            <video controls playsinline preload="metadata" poster="h-factor-title.png" src="h-factor-excerpt.mp4" aria-label="Mustafa Moumouni as the security officer in Everyone Saw Something">
+              <track kind="captions" srclang="en" label="English" src="h-factor.vtt" default>
+              <a href="h-factor-excerpt.mp4">Watch the excerpt</a>
+            </video>
+            <button class="play" type="button" hidden aria-label="Play the security officer excerpt"><span>▶ &nbsp;Play excerpt</span></button>
+          </div>
+          <figcaption>Scene excerpt · 9 seconds. The festival was real. Our team scripted the dialogue and created composite characters for this exercise.</figcaption>
+        </figure>
+      </div>
+      <div class="edit">
+        <div>
+          <h3>What the cut reveals</h3>
+          <p>An attendee needed help. The security officer needed communication. The paramedic needed coordination. I cut from one voice to the next, then let the montage fall silent. In a few seconds, the audience hears how differently each person understood the same moment.</p>
+        </div>
+        <div>
+          <h3>Giving the audience a role</h3>
+          <p>We left viewers with a question. Who makes the call? In <em>The Control Room</em>, they step into the role of a liaison, weigh reports from different teams and make two decisions. I wanted viewers to notice whose expertise they trusted and how their own words shaped the response.</p>
+        </div>
+      </div>
+    </article>
+    <section id="research" aria-labelledby="studies-title">
+      <div class="label">USC Annenberg &nbsp; / &nbsp; CMGT 540</div>
+      <h2 id="studies-title">Audience research</h2>
+      <div class="studies">
+        <article class="study" id="fashion">
+          <div class="label">Luxury fashion &nbsp; / &nbsp; Focus group</div>
+          <h3>What makes a sustainability claim credible?</h3>
+          <p>I moderated a three-person discussion about real and synthetic fur. Each participant brought a different standard of proof to the same claim.</p>
+          <dl>
+            <div><dt>Evidence</dt><dd>One wanted figures and reports before trusting either material.</dd></div>
+            <div><dt>Ethics</dt><dd>Another preferred faux fur for animal welfare reasons and asked how workers were treated.</dd></div>
+            <div><dt>Durability</dt><dd>The third looked to reviews, wear and the cost of replacing the product.</dd></div>
+          </dl>
+          <p class="take"><strong>How I’d write the product page</strong><br>I’d put the sourcing record beside the material description and explain how the garment holds up over time. These three perspectives give me questions to address in the copy. A larger study could test which ones matter most to buyers.</p>
+        </article>
+        <article class="study" id="toy-drive">
+          <div class="label">Toy drive &nbsp; / &nbsp; Logo study</div>
+          <h3>Which reindeer would make you stop and donate?</h3>
+          <p>I compared 101 survey responses across four versions of a toy-drive logo. Gold drew the most yeses (24 of 27). Red had the highest share (22 of 24) and the highest average rating for likelihood of stopping to read.</p>
+          <figure class="chart">
+            <figcaption>Share who said they would donate, by nose color</figcaption>
+            <div>Red<i style="--v:91.7%;--c:#ff7676"></i><span>91.7%</span></div>
+            <div>Gold<i style="--v:88.9%;--c:#edc469"></i><span>88.9%</span></div>
+            <div>Black<i style="--v:62.5%;--c:#aaaab8"></i><span>62.5%</span></div>
+            <div>Green<i style="--v:30.8%;--c:#64d6a0"></i><span>30.8%</span></div>
+          </figure>
+          <p class="take"><strong>What I’d test next</strong><br>The survey measured intent and didn’t establish a winner between red and gold. I’d rotate both designs across the same collection sites, keep the wording identical and count toys donated per hour.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="index.html">← Return to portfolio</a>
+    <a href="artistic.html#projects">Film, sound &amp; fashion →</a>
+  </footer>
+  <script>
+    const player=document.querySelector('video'), playButton=document.querySelector('.play');
+    playButton.hidden=false;
+    player.controls=false;
+    const showControls=()=>{playButton.hidden=true;player.controls=true;};
+    playButton.addEventListener('click',()=>{
+      showControls();
+      player.focus();
+      player.play().catch(()=>{player.controls=true;});
+    });
+    player.addEventListener('play',showControls);
+    player.addEventListener('error',showControls);
+  </script>
+</body>
+</html>

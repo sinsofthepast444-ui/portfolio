@@ -40,6 +40,12 @@
     .btn.hot{background:var(--hot);color:#140909;border:0}
     .minor{font-size:.9rem;color:var(--muted)}
     footer{padding:16px 20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .case-link{display:flex;justify-content:space-between;align-items:center;gap:8px 18px;flex-wrap:wrap;padding:17px 20px;border-top:1px solid var(--line);font-size:.96rem;line-height:1.45}
+    .case-link span{color:var(--muted);font-size:.89rem}
+    .case-link strong{color:var(--accent);font-weight:600}
+    .case-link:hover strong{text-decoration:underline}
+    .case-link:focus-visible{outline-offset:-4px}
+    @media(max-width:520px){footer{flex-wrap:wrap}}
     /* Decorative background */
     .fx{position:absolute; inset:-20%; z-index:-1; opacity:.25;
       background:
@@ -102,6 +108,10 @@
       </section>
     </div>
 
+    <a class="case-link" href="research.html">
+      <span>USC Annenberg</span>
+      <strong>The H Factor &amp; audience research →</strong>
+    </a>
     <footer>
       <span class="minor">© <span id="yr"></span> Mustafa Moumouni</span>
       <span class="minor">Choice is remembered only after winning or skipping game</span>
